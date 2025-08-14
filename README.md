@@ -94,6 +94,3 @@ We cache the last successful JSON response in `SharedPreferences`. If the networ
 - `feat: offline cache fallback`
 - `docs: add README with SOLID notes`
 
-## Notes
-- Set your NewsAPI key in `api_config.dart`.
-- Free NewsAPI sometimes restricts content fields; we gracefully handle missing fields.
